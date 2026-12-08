@@ -1,24 +1,24 @@
 # Generated from verified DataTug release artifacts. DO NOT EDIT.
 cask "datatug" do
-  version "0.162.5"
+  version "0.162.6"
 
   on_macos do
     on_arm do
-      sha256 "b988a0b4d1d742959508018a9ace4b901af3ada89d954894eab64ee0ac854c20"
+      sha256 "78d387577833065341cde5ded78d276042d96e2db4f13dd5624aacf8c8e2aff4"
       url "https://github.com/datatug/datatug/releases/download/v#{version}/datatug_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "4217bb3ba297500129797cf270a9e1e29f9bcb1721b4e8c87ac92e6f36210f9a"
+      sha256 "c9f1b580844a128697bc60a2590c92461060d4052336908de1bf3507629e7852"
       url "https://github.com/datatug/datatug/releases/download/v#{version}/datatug_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "ebbd78cd768c1587272d5229584fe1ea440163c460506c320e99c53b0c18586f"
+      sha256 "7b99220ec92baf9d883b7327975a323fce90a5311ac20398176b2ce704975175"
       url "https://github.com/datatug/datatug/releases/download/v#{version}/datatug_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "6e3e856a257828b3659cac9eb128c5bc846083f65f917b43dfe1fd6fd6e4dd4a"
+      sha256 "f0c7ecf0810a1b5bc6bbb274079b45f319fdeaaee069367e5f971e8387ae0806"
       url "https://github.com/datatug/datatug/releases/download/v#{version}/datatug_#{version}_linux_amd64.tar.gz"
     end
   end
